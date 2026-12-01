@@ -15,7 +15,17 @@ Final course project for CS ELEC 3C – Data Visualization (Group 6).
 3. **Visualize (Tableau Desktop):** `charts_group6.twb` (all charts and both dashboards) built on the Prep outputs.
 
 ## Contents
-(... the existing dataset bullets stay as they are ...)
+- `DV datasets/`: raw World Bank indicator files, each downloaded as `.xls` from https://data.worldbank.org/indicator:
+  - Urbanization: urban population (% of total), urban population growth (annual %), urban population (count), population in the largest city (% of urban), urban land area (sq. km)
+  - Living conditions: population living in slums (% of urban population), SDG 11.1.1
+  - Basic services (urban): access to electricity, basic drinking water, basic sanitation, clean cooking fuels; plus rural electricity for the urban–rural gap
+  - Context: GDP per capita, PPP (constant 2021 international $)
+- `DV datasets/UN_SDG_11.1.1_EN_LND_SLUM.json`: slum series (SDG indicator 11.1.1) from the UN SDG Global Database, the original source of the World Bank's slum indicator. Used instead of the World Bank version, which mixes values from different UN-Habitat releases. Re-downloaded automatically by the notebook if deleted.
+- `DV datasets/UN_M49_country_codes.csv`: the UN's official M49 country table (https://unstats.un.org/unsd/methodology/m49/overview/), used to match UN numeric codes to World Bank 3-letter codes and to define Southeast Asia (UN sub-region "South-eastern Asia").
+- `merge_data.ipynb`: combines every raw file into one wide table and adds `Region`, `Income Group`, `Entity Type` (Country / Aggregate), `Focus Group` (Southeast Asia / Other countries) and the UN slum series with its `Slum data type` (Government data / UN-Habitat estimate).
+- `combined_urban_indicators.csv`: output of `merge_data.ipynb`, with one row per country (or aggregate) per year and one column per indicator. Input to the Tableau Prep flow.
+- `indicator_dictionary.csv`: code, definition and source of every indicator.
+- `TABLEAU_PREP_STEPS.md`: the cleaning steps in the Tableau Prep flow and the reason for each.
 - `urban_indicators_clean.hyper`: cleaned data (2000–2024), output of the Prep flow
 - `indicator_pairs_2022.hyper`: indicator pairs for the correlation matrix, output of the Prep flow
 - `charts_group6.twb`: Tableau workbook with the EDA charts (P1–P4), the polished charts (Q1–Q6) and both dashboards
