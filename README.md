@@ -12,7 +12,7 @@ Final course project for CS ELEC 3C – Data Visualization (Group 6).
 ## Workflow
 1. **Collect & combine (Python):** `merge_data.ipynb` merges the raw World Bank files, adds the UN slum series and attaches region, income group and the Southeast Asia flag.
 2. **Clean (Tableau Prep):** `Tableau_DV_Proj2.tfl`, following the steps in `TABLEAU_PREP_STEPS.md`. Outputs `urban_indicators_clean.hyper` and `indicator_pairs_2022.hyper`.
-3. **Visualize (Tableau Desktop):** `charts_group6.twb` (all charts and both dashboards) built on the Prep outputs.
+3. **Visualize (Tableau Desktop):** `Group-6_Final-Course-Project.twbx` (all charts and both dashboards) built on the Prep outputs.
 
 ## Contents
 - `DV datasets/`: raw World Bank indicator files, each downloaded as `.xls` from https://data.worldbank.org/indicator:
@@ -46,3 +46,8 @@ python -m jupyter nbconvert --to notebook --execute --inplace merge_data.ipynb
 To add an indicator, drop its World Bank `.xls` file into `DV datasets/` and re-run.
 
 In Tableau Prep, point the input step of `Tableau_DV_Proj2.tfl` at your own copy of `combined_urban_indicators.csv` (the flow stores absolute file paths). The same applies to the `.hyper` data sources in `charts_group6.twb`.
+
+To regenerate the summary statistics table:
+```
+py -3.14 summary_statistics.py
+```
