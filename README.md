@@ -25,6 +25,8 @@ Final course project for CS ELEC 3C – Data Visualization (Group 6).
 - `merge_data.ipynb`: combines every raw file into one wide table and adds `Region`, `Income Group`, `Entity Type` (Country / Aggregate), `Focus Group` (Southeast Asia / Other countries) and the UN slum series with its `Slum data type` (Government data / UN-Habitat estimate).
 - `combined_urban_indicators.csv`: output of `merge_data.ipynb`, with one row per country (or aggregate) per year and one column per indicator. Input to the Tableau Prep flow.
 - `indicator_dictionary.csv`: code, definition and source of every indicator.
+- `summary_statistics.py`: computes the summary statistics table for the EDA section (count, missing, mean, median, min, max per indicator; countries only, 2022)
+- `summary_statistics_2022.csv`: output of `summary_statistics.py`
 - `TABLEAU_PREP_STEPS.md`: the cleaning steps in the Tableau Prep flow and the reason for each.
 - `urban_indicators_clean.hyper`: cleaned data (2000–2024), output of the Prep flow
 - `indicator_pairs_2022.hyper`: indicator pairs for the correlation matrix, output of the Prep flow
