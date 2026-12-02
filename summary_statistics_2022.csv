@@ -1,0 +1,10 @@
+﻿Indicator                                          , Count, Missing, Mean, Median, Min , Max
+Urban population (% of total)                      ,   217,       0, 62.4,   63.3, 14.7, 100.0
+Urban population growth (annual %)                 ,   216,       1,  1.6,    1.4, -7.6,   8.4
+"Slum population (% of urban, UN-Habitat estimate)",   173,      44, 20.9,    9.4, 0.0 ,  94.2
+"Electricity access, urban (%)"                    ,   213,       4, 94.5,  100.0, 15.0, 100.0
+"Electricity access, rural (%)"                    ,   208,       9, 83.2,  100.0, 1.0 , 100.0
+"Basic water access, urban (%)"                    ,   179,      38, 94.7,   98.0, 48.1, 100.0
+"Basic sanitation access, urban (%)"               ,   176,      41, 82.2,   93.9, 21.6, 100.0
+"Clean cooking access, urban (%)"                  ,   189,      28, 77.5,   97.1, 0.0 , 100.0
+"GDP per capita, PPP (log)"                        ,   199,      18,  9.6,    9.7, 6.9 ,  11.8
